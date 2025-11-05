@@ -1,0 +1,179 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow",
+  "document_type": "Job Applicant",
+  "is_active": 1,
+  "modified": "2025-11-05 10:51:07.298781",
+  "name": "Recruitment Workflow",
+  "override_status": 0,
+  "send_email_alert": 0,
+  "states": [
+   {
+    "allow_edit": "HR Manager",
+    "avoid_status_override": 0,
+    "doc_status": "0",
+    "is_optional_state": 0,
+    "message": null,
+    "next_action_email_template": null,
+    "parent": "Recruitment Workflow",
+    "parentfield": "states",
+    "parenttype": "Workflow",
+    "state": "Application",
+    "update_field": null,
+    "update_value": null
+   },
+   {
+    "allow_edit": "Interviewer",
+    "avoid_status_override": 0,
+    "doc_status": "0",
+    "is_optional_state": 0,
+    "message": null,
+    "next_action_email_template": null,
+    "parent": "Recruitment Workflow",
+    "parentfield": "states",
+    "parenttype": "Workflow",
+    "state": "Screening",
+    "update_field": null,
+    "update_value": null
+   },
+   {
+    "allow_edit": "Hiring Manager",
+    "avoid_status_override": 0,
+    "doc_status": "0",
+    "is_optional_state": 0,
+    "message": null,
+    "next_action_email_template": null,
+    "parent": "Recruitment Workflow",
+    "parentfield": "states",
+    "parenttype": "Workflow",
+    "state": "Interview",
+    "update_field": null,
+    "update_value": null
+   },
+   {
+    "allow_edit": "General Manager",
+    "avoid_status_override": 0,
+    "doc_status": "0",
+    "is_optional_state": 0,
+    "message": null,
+    "next_action_email_template": null,
+    "parent": "Recruitment Workflow",
+    "parentfield": "states",
+    "parenttype": "Workflow",
+    "state": "Offer",
+    "update_field": null,
+    "update_value": null
+   },
+   {
+    "allow_edit": "General Manager",
+    "avoid_status_override": 0,
+    "doc_status": "1",
+    "is_optional_state": 0,
+    "message": null,
+    "next_action_email_template": null,
+    "parent": "Recruitment Workflow",
+    "parentfield": "states",
+    "parenttype": "Workflow",
+    "state": "Hired",
+    "update_field": null,
+    "update_value": null
+   },
+   {
+    "allow_edit": "General Manager",
+    "avoid_status_override": 0,
+    "doc_status": "1",
+    "is_optional_state": 0,
+    "message": null,
+    "next_action_email_template": null,
+    "parent": "Recruitment Workflow",
+    "parentfield": "states",
+    "parenttype": "Workflow",
+    "state": "Rejected",
+    "update_field": null,
+    "update_value": null
+   }
+  ],
+  "transitions": [
+   {
+    "action": "Send for screening",
+    "allow_self_approval": 1,
+    "allowed": "HR Manager",
+    "condition": null,
+    "next_state": "Screening",
+    "parent": "Recruitment Workflow",
+    "parentfield": "transitions",
+    "parenttype": "Workflow",
+    "state": "Application"
+   },
+   {
+    "action": "Schedule interview",
+    "allow_self_approval": 1,
+    "allowed": "Interviewer",
+    "condition": null,
+    "next_state": "Interview",
+    "parent": "Recruitment Workflow",
+    "parentfield": "transitions",
+    "parenttype": "Workflow",
+    "state": "Screening"
+   },
+   {
+    "action": "Reject",
+    "allow_self_approval": 1,
+    "allowed": "Interviewer",
+    "condition": null,
+    "next_state": "Rejected",
+    "parent": "Recruitment Workflow",
+    "parentfield": "transitions",
+    "parenttype": "Workflow",
+    "state": "Screening"
+   },
+   {
+    "action": "Make Offer",
+    "allow_self_approval": 1,
+    "allowed": "Hiring Manager",
+    "condition": null,
+    "next_state": "Offer",
+    "parent": "Recruitment Workflow",
+    "parentfield": "transitions",
+    "parenttype": "Workflow",
+    "state": "Interview"
+   },
+   {
+    "action": "Reject",
+    "allow_self_approval": 1,
+    "allowed": "Hiring Manager",
+    "condition": null,
+    "next_state": "Rejected",
+    "parent": "Recruitment Workflow",
+    "parentfield": "transitions",
+    "parenttype": "Workflow",
+    "state": "Interview"
+   },
+   {
+    "action": "Mark as hired",
+    "allow_self_approval": 1,
+    "allowed": "General Manager",
+    "condition": null,
+    "next_state": "Hired",
+    "parent": "Recruitment Workflow",
+    "parentfield": "transitions",
+    "parenttype": "Workflow",
+    "state": "Offer"
+   },
+   {
+    "action": "Reject",
+    "allow_self_approval": 1,
+    "allowed": "General Manager",
+    "condition": null,
+    "next_state": "Rejected",
+    "parent": "Recruitment Workflow",
+    "parentfield": "transitions",
+    "parenttype": "Workflow",
+    "state": "Offer"
+   }
+  ],
+  "workflow_name": "Recruitment Workflow",
+  "workflow_state_field": "workflow_state"
+ }
+]

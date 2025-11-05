@@ -213,3 +213,13 @@ app_license = "MIT"
 # auth_hooks = [
 # 	"hrms_custom.auth.validate"
 # ]
+fixtures = [
+    "Workflow",
+    "Workflow State",
+    "Workflow Action Master",
+    "Server Script",
+    "Custom Field",
+    "Property Setter", 
+    "Client Script",
+    "Report"
+]

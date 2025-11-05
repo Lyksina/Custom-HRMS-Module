@@ -1,0 +1,51 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2025-11-05 07:53:51.342070",
+  "name": "Approve",
+  "workflow_action_name": "Approve"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2025-11-05 07:53:51.349172",
+  "name": "Review",
+  "workflow_action_name": "Review"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2025-11-05 10:47:46.637058",
+  "name": "Send for screening",
+  "workflow_action_name": "Send for screening"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2025-11-05 10:48:16.033677",
+  "name": "Schedule interview",
+  "workflow_action_name": "Schedule interview"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2025-11-05 10:49:13.235927",
+  "name": "Make Offer",
+  "workflow_action_name": "Make Offer"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2025-11-05 10:50:27.339549",
+  "name": "Mark as hired",
+  "workflow_action_name": "Mark as hired"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2025-11-05 07:53:51.345484",
+  "name": "Reject",
+  "workflow_action_name": "Reject"
+ }
+]
